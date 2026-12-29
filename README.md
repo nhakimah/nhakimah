@@ -4,10 +4,9 @@
 
 - <b>Time Series Analysis</b>
   - [Trip in Cook County, IL USA](https://github.com/nhakimah/Capstone-Project)
-
-<h2>📺 Video Resume</h2>
-
-- [Data Science/Analyst Video Resume](https://drive.google.com/file/d/1eJ0m2BITIgrPoXJ0NDQyPIXP5UlApF_P/view?usp=drive_link)
+  - [RAG-using-Python](https://github.com/nhakimah/RAG-using-Python)
+  - [Margins-Summary-Automation](https://github.com/nhakimah/RAG-using-Python)
+  - [Margins-Summary-Automation](https://github.com/nhakimah/Local-AI-Data-Analyst-Ollama-Qwen2-OpenCode-)
 
 <h2> 🤳 Connect with me:</h2>
 
