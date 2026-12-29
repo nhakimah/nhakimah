@@ -6,7 +6,7 @@
   - [Trip in Cook County, IL USA](https://github.com/nhakimah/Capstone-Project)
   - [RAG-using-Python](https://github.com/nhakimah/RAG-using-Python)
   - [Margins-Summary-Automation](https://github.com/nhakimah/RAG-using-Python)
-  - [Margins-Summary-Automation](https://github.com/nhakimah/Local-AI-Data-Analyst-Ollama-Qwen2-OpenCode-)
+  - [Local-AI-Data-Analyst-Ollama-Qwen2-OpenCode](https://github.com/nhakimah/Local-AI-Data-Analyst-Ollama-Qwen2-OpenCode-)
 
 <h2> 🤳 Connect with me:</h2>
 
